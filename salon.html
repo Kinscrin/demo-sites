@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Студия красоты «Лилия» — демо</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,sans-serif;color:#2b2b2b;line-height:1.6}
+header{background:#fdf0f3;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+header b{font-size:1.3rem;color:#b03060}nav a{margin-left:18px;color:#2b2b2b;text-decoration:none}
+.hero{background:linear-gradient(135deg,#f8c8d4,#fdf0f3);padding:90px 5%;text-align:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);color:#7a1f45}.hero p{margin:16px 0 28px;font-size:1.15rem}
+.btn{background:#b03060;color:#fff;padding:14px 30px;border-radius:30px;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
+section{padding:60px 5%;max-width:1000px;margin:auto}h2{text-align:center;margin-bottom:30px;color:#7a1f45}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{border:1px solid #f0d5dd;border-radius:14px;padding:22px}.card strong{color:#b03060;font-size:1.2rem}
+form{display:grid;gap:12px;max-width:420px;margin:auto}input,select{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:1rem}
+#ok{display:none;text-align:center;color:#2a7a3b;margin-top:14px}footer{background:#7a1f45;color:#fff;text-align:center;padding:24px}
+</style></head><body>
+<header><b>Лилия</b><nav><a href="#uslugi">Услуги</a><a href="#zapis">Запись</a></nav></header>
+<div class="hero"><h1>Красота без спешки</h1><p>Маникюр, стрижки и уход в центре города</p><a class="btn" href="#zapis">Записаться</a></div>
+<section id="uslugi"><h2>Услуги и цены</h2><div class="grid">
+<div class="card"><h3>Маникюр</h3><p>Классический или аппаратный</p><strong>от 35 BYN</strong></div>
+<div class="card"><h3>Стрижка</h3><p>Женская, мужская, детская</p><strong>от 30 BYN</strong></div>
+<div class="card"><h3>Окрашивание</h3><p>Однотонное и сложное</p><strong>от 90 BYN</strong></div>
+<div class="card"><h3>Уход за лицом</h3><p>Чистка, пилинг, маски</p><strong>от 60 BYN</strong></div></div></section>
+<section id="zapis"><h2>Онлайн-запись</h2>
+<form id="f"><input name="name" placeholder="Ваше имя" required><input name="phone" type="tel" placeholder="Телефон" required pattern="[0-9+ ()-]{7,}">
+<select name="service"><option>Маникюр</option><option>Стрижка</option><option>Окрашивание</option><option>Уход за лицом</option></select>
+<button class="btn">Отправить заявку</button></form><p id="ok">Спасибо! Мы перезвоним в течение 15 минут.</p></section>
+<footer>Демо-сайт. Все названия вымышлены. Сделано для портфолио.</footer>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();e.target.style.display='none';document.getElementById('ok').style.display='block'})</script>
+</body></html>
